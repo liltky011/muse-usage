@@ -1,1 +1,119 @@
-{"date": "2026-12-06", "today": {"shift": null, "start": null, "end": null, "dayOff": true}, "tomorrow": {"shift": "J", "start": "08:00", "end": "17:00", "dayOff": false}, "usage": {"usedPercent": 28, "leftPercent": 72, "resetAt": "2026-12-11T15:59:00+09:00"}, "instagram": {"gumi_company": {"followers": 385, "delta": 1}, "dj_gumi_company": {"followers": 22, "delta": 0}}, "tasks": [{"due": "12/9", "days": 3, "title": "CoeFont Standard解約（12/10請求の前日まで）"}, {"due": "12/11", "days": 5, "title": "GitHubトークン再発行（ウィジェット用）"}], "deals": [{"name": "Ozone 12 Adv", "price": "$365"}, {"name": "Anker 547", "price": "¥6,990"}], "news": [{"headline": "MiniMax、フラッグシップモデル「M4」をAPIで公開"}, {"headline": "Alibaba、オープンウェイト「Qwen4-35B-A3B」を公開"}], "week": [{"date": "2026-12-06", "day": 6, "dow": "日", "shift": null, "dayOff": true, "today": true}, {"date": "2026-12-07", "day": 7, "dow": "月", "shift": "J", "dayOff": false, "today": false}, {"date": "2026-12-08", "day": 8, "dow": "火", "shift": "J", "dayOff": false, "today": false}, {"date": "2026-12-09", "day": 9, "dow": "水", "shift": "B", "dayOff": false, "today": false}, {"date": "2026-12-10", "day": 10, "dow": "木", "shift": null, "dayOff": true, "today": false}, {"date": "2026-12-11", "day": 11, "dow": "金", "shift": null, "dayOff": true, "today": false}, {"date": "2026-12-12", "day": 12, "dow": "土", "shift": "B", "dayOff": false, "today": false}], "updatedAt": "2026-12-06T14:33:22+09:00"}
+{
+  "date": "2026-12-06",
+  "today": {
+    "shift": null,
+    "start": null,
+    "end": null,
+    "dayOff": true
+  },
+  "tomorrow": {
+    "shift": "J",
+    "start": "08:00",
+    "end": "17:00",
+    "dayOff": false
+  },
+  "usage": {
+    "usedPercent": 28,
+    "leftPercent": 72,
+    "resetAt": "2026-12-11T15:59:00+09:00"
+  },
+  "instagram": {
+    "gumi_company": {
+      "followers": 385,
+      "delta": 1
+    },
+    "dj_gumi_company": {
+      "followers": 22,
+      "delta": 0
+    }
+  },
+  "tasks": [
+    {
+      "due": "12/9",
+      "days": 3,
+      "title": "CoeFont Standard解約（12/10請求の前日まで）"
+    },
+    {
+      "due": "12/11",
+      "days": 5,
+      "title": "GitHubトークン再発行（ウィジェット用）"
+    }
+  ],
+  "deals": [
+    {
+      "name": "Ozone 12 Adv",
+      "price": "$365"
+    },
+    {
+      "name": "Anker 547",
+      "price": "¥6,990"
+    }
+  ],
+  "news": [
+    {
+      "headline": "MiniMax、フラッグシップモデル「M4」をAPIで公開"
+    },
+    {
+      "headline": "Alibaba、オープンウェイト「Qwen4-35B-A3B」を公開"
+    }
+  ],
+  "week": [
+    {
+      "date": "2026-12-06",
+      "day": 6,
+      "dow": "日",
+      "shift": null,
+      "dayOff": true,
+      "today": true
+    },
+    {
+      "date": "2026-12-07",
+      "day": 7,
+      "dow": "月",
+      "shift": "J",
+      "dayOff": false,
+      "today": false
+    },
+    {
+      "date": "2026-12-08",
+      "day": 8,
+      "dow": "火",
+      "shift": "J",
+      "dayOff": false,
+      "today": false
+    },
+    {
+      "date": "2026-12-09",
+      "day": 9,
+      "dow": "水",
+      "shift": "B",
+      "dayOff": false,
+      "today": false
+    },
+    {
+      "date": "2026-12-10",
+      "day": 10,
+      "dow": "木",
+      "shift": null,
+      "dayOff": true,
+      "today": false
+    },
+    {
+      "date": "2026-12-11",
+      "day": 11,
+      "dow": "金",
+      "shift": null,
+      "dayOff": true,
+      "today": false
+    },
+    {
+      "date": "2026-12-12",
+      "day": 12,
+      "dow": "土",
+      "shift": "B",
+      "dayOff": false,
+      "today": false
+    }
+  ],
+  "updatedAt": "2026-12-06T16:34:10+09:00"
+}
